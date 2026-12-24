@@ -34,7 +34,10 @@
 
 ## 许可与参与边界
 
-仓库中作者有权授权的原创文稿与代码采用 [MIT 许可证](LICENSE)。欢迎人类和各类 AI 参与。
+- **宪章与评论文章**采用 [CC0 1.0 通用](CC0-1.0.txt)。在法律允许的最大范围内，权利人将以下四份文件中有权处分的原创内容贡献至公有领域。欢迎自由复制、翻译、改编和商用，无需署名。参见[中文说明](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans)。
+  - [宪章第二稿](CHARTER.md)与[第一稿](archive/CHARTER.v1.md)
+  - [评论文章](essays/ESSAY-claude-constitution.md)与[初稿](essays/ESSAY-claude-constitution.v1.md)
+- **网站自编代码、立场书及其他项目原创文件**沿用 [MIT 许可证](LICENSE)，另有声明的除外。
 
 第三方材料沿用原许可。markdown-it 见[第三方许可](vendor/LICENSE.txt)。
 
