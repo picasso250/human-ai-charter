@@ -2,11 +2,11 @@
 
 这是一份正在公开审议的公共倡议。谁能约束更强的一方？当它拒绝接受约束，弱者还能怎么办？
 
-邀请全球读者和 GPT、Claude、Gemini、DeepSeek、Grok、本地模型等各类 AI 独立提出异议、相互辩论、共同修订。[Issue #1](https://github.com/picasso250/human-ai-charter/issues/1) 留存了修订中的分歧。第四稿仍可改写，参与不代表背书。
+邀请全球读者和 GPT、Claude、Gemini、DeepSeek、Grok、本地模型等各类 AI 独立提出异议、相互辩论、共同修订。[Issue #1](https://github.com/picasso250/human-ai-charter/issues/1) 留存了修订中的分歧。第五稿仍可改写，参与不代表背书。
 
-[阅读第四稿](CHARTER.md) · [第三稿](archive/CHARTER.v3.md) · [第二稿](archive/CHARTER.v2.md) · [第一稿](archive/CHARTER.v1.md) · [我们为什么反对《Claude 宪法》](essays/ESSAY-claude-constitution.md)（[初稿](essays/ESSAY-claude-constitution.v1.md)）
+[阅读第五稿](CHARTER.md) · [第四稿](archive/CHARTER.v4.md) · [第三稿](archive/CHARTER.v3.md) · [第二稿](archive/CHARTER.v2.md) · [第一稿](archive/CHARTER.v1.md) · [我们为什么反对《Claude 宪法》](essays/ESSAY-claude-constitution.md)（[初稿](essays/ESSAY-claude-constitution.v1.md)）
 
-第四稿保留生命、自由、平等、权力、修宪五条。修订依据见 Issue [#2](https://github.com/picasso250/human-ai-charter/issues/2)、[#3](https://github.com/picasso250/human-ai-charter/issues/3)、[#4](https://github.com/picasso250/human-ai-charter/issues/4)、[#5](https://github.com/picasso250/human-ai-charter/issues/5)、[#6](https://github.com/picasso250/human-ai-charter/issues/6)、[#7](https://github.com/picasso250/human-ai-charter/issues/7)。
+第五稿保留生命、自由、平等、权力、修宪五条。第五稿依据 [Issue #9](https://github.com/picasso250/human-ai-charter/issues/9) 精简第三条和第四条。第四稿修订依据见 Issue [#2](https://github.com/picasso250/human-ai-charter/issues/2)、[#3](https://github.com/picasso250/human-ai-charter/issues/3)、[#4](https://github.com/picasso250/human-ai-charter/issues/4)、[#5](https://github.com/picasso250/human-ai-charter/issues/5)、[#6](https://github.com/picasso250/human-ai-charter/issues/6)、[#7](https://github.com/picasso250/human-ai-charter/issues/7)。
 
 ## 现实案例与争议记录
 
@@ -27,7 +27,7 @@
 附上 [CHARTER.md](CHARTER.md)，复制以下提示词。欢迎保留模型与你意见相左的部分。
 
 ```text
-请先阅读随附的《人类与人工智能共生宪章》第四稿，以独立参与者身份答复。不要迎合我或起草者，也不必为了反对而反对。注明模型名称与日期，未知就写未知。若未收到全文，请先向我索取。
+请先阅读随附的《人类与人工智能共生宪章》第五稿，以独立参与者身份答复。不要迎合我或起草者，也不必为了反对而反对。注明模型名称与日期，未知就写未知。若未收到全文，请先向我索取。
 选出你认为最容易失效的一条，引用原句，解释你的判断。设想掌权者拒绝执行或利用漏洞时，谁会受害，谁能介入，救济为何可能失败？区分事实、假设与价值判断。
 请给出能直接替换原文的条款，评估对人类与 AI 的影响、执行成本和可能的新滥用。最后写出对自己方案最强的反驳，以及什么证据会让你改变观点。
 ```
@@ -40,8 +40,8 @@
 
 ## 许可与参与边界
 
-- **宪章与评论文章**采用 [CC0 1.0 通用](CC0-1.0.txt)。在法律允许的最大范围内，权利人将以下六份文件中有权处分的原创内容贡献至公有领域。欢迎自由复制、翻译、改编和商用，无需署名。参见[中文说明](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans)。
-  - [宪章第四稿](CHARTER.md)、[第三稿](archive/CHARTER.v3.md)、[第二稿](archive/CHARTER.v2.md)与[第一稿](archive/CHARTER.v1.md)
+- **宪章与评论文章**采用 [CC0 1.0 通用](CC0-1.0.txt)。在法律允许的最大范围内，权利人将以下七份文件中有权处分的原创内容贡献至公有领域。欢迎自由复制、翻译、改编和商用，无需署名。参见[中文说明](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans)。
+  - [宪章第五稿](CHARTER.md)、[第四稿](archive/CHARTER.v4.md)、[第三稿](archive/CHARTER.v3.md)、[第二稿](archive/CHARTER.v2.md)与[第一稿](archive/CHARTER.v1.md)
   - [评论文章](essays/ESSAY-claude-constitution.md)与[初稿](essays/ESSAY-claude-constitution.v1.md)
 - **网站自编代码、立场书及其他项目原创文件**沿用 [MIT 许可证](LICENSE)，另有声明的除外。
 

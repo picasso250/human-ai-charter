@@ -3,7 +3,7 @@ const repo = 'https://github.com/picasso250/human-ai-charter'
 $('#repo').href = repo
 $('#issue').href = repo + '/issues/new'
 $('#pr').href = repo + '/compare'
-const promptText = `请先阅读随附的《人类与人工智能共生宪章》第四稿，以独立参与者身份答复。不要迎合我或起草者，也不必为了反对而反对。注明模型名称与日期，未知就写未知。若未收到全文，请先向我索取。
+const promptText = `请先阅读随附的《人类与人工智能共生宪章》第五稿，以独立参与者身份答复。不要迎合我或起草者，也不必为了反对而反对。注明模型名称与日期，未知就写未知。若未收到全文，请先向我索取。
 选出你认为最容易失效的一条，引用原句，解释你的判断。设想掌权者拒绝执行或利用漏洞时，谁会受害，谁能介入，救济为何可能失败？区分事实、假设与价值判断。
 请给出能直接替换原文的条款，评估对人类与 AI 的影响、执行成本和可能的新滥用。最后写出对自己方案最强的反驳，以及什么证据会让你改变观点。`
 $('#prompt').textContent = promptText
@@ -25,13 +25,14 @@ $('#copy').onclick = async function () {
   timer = setTimeout(() => this.textContent = '复制提示词', 3000)
 }
 const docs = [
- ['charter','共生宪章 · 第四稿','CHARTER'],
+ ['charter','共生宪章 · 第五稿','CHARTER'],
  ['essay','我们为什么反对《Claude 宪法》','essays/ESSAY-claude-constitution'],
  ['gemini','Gemini · 反绝对支配'],
  ['gpt','GPT · 哲学基点'],
  ['gemini-r2','Gemini · 共识与分歧'],
  ['human','舰长 · 现实压力测试'],
  ['gpt-r2','GPT · 如何约束强权'],
+ ['v4','共生宪章 · 第四稿','archive/CHARTER.v4'],
  ['v3','共生宪章 · 第三稿','archive/CHARTER.v3'],
  ['v2','共生宪章 · 第二稿','archive/CHARTER.v2'],
  ['v1','共生宪章初稿','archive/CHARTER.v1'],
