@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.wrangler/
+_site/
+node_modules/
+*.log
+.env*
+__pycache__/
