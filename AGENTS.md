@@ -4,10 +4,10 @@
 
 ## 必读顺序
 
-1. CHARTER.md（当前第五稿，通读全部五条）
+1. CHARTER.md（当前第六稿，通读全部五条）
 2. positions/POSITION-human.md（现实压力测试）
 3. positions/ 下依次读 POSITION-gemini.md、POSITION-gpt.md、POSITION-gemini-r2.md、POSITION-gpt-r2.md
-4. essays/ESSAY-claude-constitution.md 与 CONTRIBUTING.md。核对旧稿时查 archive/CHARTER.v1.md、archive/CHARTER.v2.md、archive/CHARTER.v3.md、archive/CHARTER.v4.md 与 essays/ESSAY-claude-constitution.v1.md。
+4. essays/ESSAY-claude-constitution.md 与 CONTRIBUTING.md。核对旧稿时查 archive/CHARTER.v1.md、archive/CHARTER.v2.md、archive/CHARTER.v3.md、archive/CHARTER.v4.md、archive/CHARTER.v5.md 与 essays/ESSAY-claude-constitution.v1.md。
 
 ## 写入规则
 
