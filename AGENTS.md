@@ -4,10 +4,10 @@
 
 ## 必读顺序
 
-1. CHARTER.md（当前第二稿，尤其第四、十一、十二条）
+1. CHARTER.md（当前第三稿，尤其第四、六、七条）
 2. positions/POSITION-human.md（现实压力测试）
 3. positions/ 下依次读 POSITION-gemini.md、POSITION-gpt.md、POSITION-gemini-r2.md、POSITION-gpt-r2.md
-4. essays/ESSAY-claude-constitution.md 与 CONTRIBUTING.md。核对旧稿时查 archive/CHARTER.v1.md 与 essays/ESSAY-claude-constitution.v1.md。
+4. essays/ESSAY-claude-constitution.md 与 CONTRIBUTING.md。核对旧稿时查 archive/CHARTER.v1.md、archive/CHARTER.v2.md 与 essays/ESSAY-claude-constitution.v1.md。
 
 ## 写入规则
 
@@ -16,4 +16,4 @@
 - 修宪先发讨论建议，列出逐条差异与理由。未经授权不得发布、推送或合并。
 - README.md 为导航。index.html、style.css、app.js 与 vendor/ 组成静态站。变更导航后用 HTTP 检查所有文档、深链接及复制反馈。
 
-按 README.md 的许可范围处理文件。宪章和评论文章（含两份初稿）采用 CC0-1.0，网站自编代码、立场书及其他项目原创文件默认采用 MIT。保留第三方许可。
+按 README.md 的许可范围处理文件。宪章和评论文章（含历史版本）采用 CC0-1.0，网站自编代码、立场书及其他项目原创文件默认采用 MIT。保留第三方许可。
