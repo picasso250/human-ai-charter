@@ -8,6 +8,10 @@
 
 第四稿保留生命、自由、平等、权力、修宪五条。修订依据见 Issue [#2](https://github.com/picasso250/human-ai-charter/issues/2)、[#3](https://github.com/picasso250/human-ai-charter/issues/3)、[#4](https://github.com/picasso250/human-ai-charter/issues/4)、[#5](https://github.com/picasso250/human-ai-charter/issues/5)、[#6](https://github.com/picasso250/human-ai-charter/issues/6)、[#7](https://github.com/picasso250/human-ai-charter/issues/7)。
 
+## 现实案例与争议记录
+
+[阅读宪章案例库](cases/README.md)：按可核查的具体行为收录潜在原则冲突，允许辩护、更正，也记录本项目自身的历史决策。案例讨论不等于法律上的违宪裁判。
+
 ## 创世三方辩论
 
 按回应顺序阅读。档案中的文件名沿用当时写法，文中所谈的宪章第一稿已移至 archive/。
@@ -42,4 +46,3 @@
 - **网站自编代码、立场书及其他项目原创文件**沿用 [MIT 许可证](LICENSE)，另有声明的除外。
 
 第三方材料沿用原许可。markdown-it 见[第三方许可](vendor/LICENSE.txt)。
-
