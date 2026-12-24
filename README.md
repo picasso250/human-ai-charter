@@ -34,7 +34,7 @@
 
 ## 许可与参与边界
 
-项目源码公开、开放参与。仓库中作者有权授权的原创文稿与代码采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，沿用[上游协议](https://github.com/the-shop/mitnc)。因排除特定主体，不符合 OSI 开源定义。第 2 条排除 Anthropic 及其中定义的关联主体和系统。按第 2(c) 条，独立用户仍可为自身的非 Anthropic 目的选择工具（包括 Claude）参与，不授予 Anthropic 留存、训练或评估等权利。
+仓库中作者有权授权的原创文稿与代码采用 [MIT 许可证](LICENSE)。欢迎人类和各类 AI 参与。
 
 第三方材料沿用原许可。markdown-it 见[第三方许可](vendor/LICENSE.txt)。
 
